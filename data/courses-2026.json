@@ -388,5 +388,178 @@
         "width": 15
       }
     ]
+  },
+  {
+    "id": "course_1796693982329",
+    "name": "26 시즌마감 5k",
+    "distanceKm": 5,
+    "year": 2026,
+    "savedAt": "2026-12-08T01:39:42.329Z",
+    "encoded": "ecedFy_bdWP?P@P?P?P@P?P?P@P?P?P?P@N?NHNHRBP?P@P?P@P?P@P?P@P?P?P@P?P?P?P@P?P?P?P@P?P?P?P@P?P?P?P@P?P?P?P@P?P?P?N@P?P?P?P@P?P@P?P@P@P?P@P?P@P?P@P?P@P?P?P@P?P@P?P@P?P?P@P?P@P?P@P?P?P@P?P@P?P@N@P@PBRBP?P?P?P?P?RCNINGL?P?P@P?P@NDPDNDPDPDPDNBLJHNBTBTBT@TBT@T?V?T?T?V?T?T?V?T?T?V?T?T?V?T?T@V?T?T?V?T?T?V?T?T?V?T?T?V?T?T?V?T?T?V?T?V?T?T?V?T?T@V?T?T?V?T?T?V?T?T?V?T?T?V?TAT?V?T?T?V?T?T?V?T?T?V?T?T?V@T?T?V?T?T?V@T?T?V?T?V?T?T?T?V?T?V?T?T?V?T@T?V?T?T?V?T?T?V?T@T?V?T?T?V?T?T?V?T?T?V?T?T?VAT?TAV?TCTCTCTERCTGRGTGRERGRBH?UGRHEFSFUFSFSFUBUDSBWBU@U@W@U?U?W@U?U?W?U?U?W?U?U?WAU?U?W?U?U?W?U?WAU?U?W?U?U?W?U?U?W?U?U?W?U?U?W?U?UAW?U?U?W?U?U?WAU?U?W?U?U?W?U?U?W?U?U?W?U?U?W?U?U?W?U?U@W?U?W?U?U?W?UAU?W?U?U?W?UAU?W?U?U?W?U?U?W?U?U?W?U?U?W?U?U@W?UAU?W?U?U?W?U?U?W?U?U?W?U?WAU?U?W?U?U?W?U?UAWCUCUAUCWEUIQQKOEQGQEOEQEQGQEQAQAQ?QAS@OFOHM@Q?Q?Q?QAQ?QAQCQCQAQ?QAQ?QAQ?QAQ?Q?QAQ?QAQ?QAQ?Q?QAQ?QAQ?Q?QAQ?QAQ?QAQ?QAQ?OAQAQ?QAQ?SAO?Q?QAQ?Q?Q?QAQ?Q?Q?QAQ?Q?Q?QAQ?Q?Q?QAQ?Q?Q?QAQ?Q?Q?QAQ?Q?Q?QAQ?QAQ?QAQ?Q?QAQ?MAQIQKQ?Q?Q?QAQ?Q?Q?QAQ?Q?Q?Q?Q?",
+    "turnPoints": [
+      4.744594516389327
+    ],
+    "widthSections": [
+      {
+        "fromKm": 0,
+        "toKm": 0.05,
+        "width": 10
+      },
+      {
+        "fromKm": 0.05,
+        "toKm": 0.09,
+        "width": 11
+      },
+      {
+        "fromKm": 0.09,
+        "toKm": 0.129,
+        "width": 12
+      },
+      {
+        "fromKm": 0.129,
+        "toKm": 0.18,
+        "width": 13
+      },
+      {
+        "fromKm": 0.18,
+        "toKm": 0.22,
+        "width": 14
+      },
+      {
+        "fromKm": 0.22,
+        "toKm": 1.099,
+        "width": 15
+      },
+      {
+        "fromKm": 1.099,
+        "toKm": 1.109,
+        "width": 14
+      },
+      {
+        "fromKm": 1.109,
+        "toKm": 1.119,
+        "width": 13
+      },
+      {
+        "fromKm": 1.119,
+        "toKm": 1.128,
+        "width": 11
+      },
+      {
+        "fromKm": 1.128,
+        "toKm": 1.137,
+        "width": 10
+      },
+      {
+        "fromKm": 1.137,
+        "toKm": 1.146,
+        "width": 9
+      },
+      {
+        "fromKm": 1.146,
+        "toKm": 1.156,
+        "width": 7
+      },
+      {
+        "fromKm": 1.156,
+        "toKm": 1.166,
+        "width": 6
+      },
+      {
+        "fromKm": 1.166,
+        "toKm": 1.196,
+        "width": 5
+      },
+      {
+        "fromKm": 1.196,
+        "toKm": 1.246,
+        "width": 6
+      },
+      {
+        "fromKm": 1.246,
+        "toKm": 1.296,
+        "width": 7
+      },
+      {
+        "fromKm": 1.296,
+        "toKm": 3.827,
+        "width": 8
+      },
+      {
+        "fromKm": 3.827,
+        "toKm": 3.859,
+        "width": 7
+      },
+      {
+        "fromKm": 3.859,
+        "toKm": 3.889,
+        "width": 6
+      },
+      {
+        "fromKm": 3.889,
+        "toKm": 3.899,
+        "width": 5
+      },
+      {
+        "fromKm": 3.899,
+        "toKm": 3.909,
+        "width": 6
+      },
+      {
+        "fromKm": 3.909,
+        "toKm": 3.919,
+        "width": 7
+      },
+      {
+        "fromKm": 3.919,
+        "toKm": 3.939,
+        "width": 8
+      },
+      {
+        "fromKm": 3.939,
+        "toKm": 3.949,
+        "width": 9
+      },
+      {
+        "fromKm": 3.949,
+        "toKm": 3.959,
+        "width": 10
+      },
+      {
+        "fromKm": 3.959,
+        "toKm": 3.969,
+        "width": 11
+      },
+      {
+        "fromKm": 3.969,
+        "toKm": 3.981,
+        "width": 12
+      },
+      {
+        "fromKm": 3.981,
+        "toKm": 3.991,
+        "width": 13
+      },
+      {
+        "fromKm": 3.991,
+        "toKm": 4.001,
+        "width": 14
+      },
+      {
+        "fromKm": 4.001,
+        "toKm": 4.968,
+        "width": 15
+      },
+      {
+        "fromKm": 4.968,
+        "toKm": 4.978,
+        "width": 14
+      },
+      {
+        "fromKm": 4.978,
+        "toKm": 4.988,
+        "width": 12
+      }
+    ]
   }
 ]
